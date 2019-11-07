@@ -26,8 +26,8 @@ OR
 {
   Format: {
     name: "STRING",
-    components: array of valid component addresses
+    components: array of valid Holochain addresses of 'Component' definitions
   }
 }
 ```
-See the [[address]] type.
+See the [[Holochain address]] type.
