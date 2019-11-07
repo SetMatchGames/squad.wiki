@@ -1,5 +1,4 @@
-# Squad SDK Documentation
-***Pre-alpha***
+Version: ***Pre-alpha***
 
 ### High-level functionality
 The Squad SDK aims to enable game developers to build games incorporating community-created and curated components, formats, and other game elements. Using the SDK, a game's community can 
@@ -16,12 +15,13 @@ The SDK is currently implemented only in Javascript (as we are starting with web
 
 ## API
 #### *runGame(definition)*
-Inputs: [definition](/definition)
+Inputs: 
+ - [[definition]]
 
 #### *registerRunner(type_, runner)*
 
-#### *metastore*
+### *metastore*
 
-#### *curation*
+### *curation*
 
 #### *newDefinitionWithBond(definition, addressOfCurve, initialBuyUnits, opts)*
