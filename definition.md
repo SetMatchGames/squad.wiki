@@ -1,4 +1,3 @@
-# definition
 Version: ***Pre-alpha***
 
 Datatype in the Javascript implementation of the Squad SDK.
