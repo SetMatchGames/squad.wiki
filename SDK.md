@@ -14,14 +14,21 @@ The SDK is also being using to build squad.games, a game store and launcher for 
 The SDK is currently implemented only in Javascript (as we are starting with web games), but we hope to implement it in many environments in the future.
 
 ## API
-#### *runGame(definition)*
+#### `runGame(definition)`
+Run a game by inputting a game's metadata into the runner associated with the game definition.
+
 Inputs: 
- - [[definition]]
+ - `definition`: Game [[definition]]
 
-#### *registerRunner(type_, runner)*
+#### `registerRunner(type_, runner)`
+Register a new game runner (e.g. code that takes in game metadata and launches the game).
 
-### *metastore*
+Inputs:
+ - `type_`: string (the name of the runner)
+ - `runner`: function (the runner)
 
-### *curation*
+### `metastore`
 
-#### *newDefinitionWithBond(definition, addressOfCurve, initialBuyUnits, opts)*
+### `curation`
+
+#### `newDefinitionWithBond(definition, addressOfCurve, initialBuyUnits, opts)`
