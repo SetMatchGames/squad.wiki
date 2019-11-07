@@ -1,0 +1,1 @@
+Documentation for the `definition` type in the Javascript implementation of the Squad SDK.
