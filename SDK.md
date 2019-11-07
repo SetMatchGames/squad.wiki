@@ -28,7 +28,19 @@ Inputs:
  - `runner`: function (the runner)
 
 ### `metastore`
+The metastore API: used to store and pass around metadata for games and game elements in a p2p manner. Built on Holochain.
 
 ### `curation`
+The curation API: used to create automated token markets for games and game elements (curved bonds), associated with metadata in the metastore. Also includes "curation market" features (discoverability powered by market activity). Built on Ethereum and requires a connection to [Web3](https://web3js.readthedocs.io/en/v1.2.0/index.html).
 
 #### `newDefinitionWithBond(definition, addressOfCurve, initialBuyUnits, opts)`
+Function combining metastore and curation APIs: for a new game element, creates a new metadata entry in the metastore and a new curved bond (token market) in the curation market.
+
+Inputs: 
+ - `definition`: [[definition]]
+ - `addressOfCurve`: string (Ethereum smart contract address, this is a parameter for creating the automatic token market)
+ - `initialBuyUnits`: positive integer (number of tokens the submitter would like to buy initially)
+ - `opts`: [web3 transaction object](https://web3js.readthedocs.io/en/v1.2.0/web3-eth.html#eth-sendtransaction-return) (this includes the tokens used to buy the `initialBuyUnits`)
+
+Returns:
+ - [[Holochain address]] (the address of the newly created metastore entry, which is also the effective address of the curation market)
