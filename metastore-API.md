@@ -12,8 +12,8 @@ Outputs: `squad.connection` (the new websocket connection)
 Set callback to be run when the websocket connection returns a particular message.
 
 Inputs:
- - `message`: string output to look for from the websocket connection
- - `f`: function to run when the `message` is received.
+ - `message`: string (output to look for from the websocket connection)
+ - `f`: function (runs when the `message` is received)
 
 Example:
 ```
@@ -42,8 +42,8 @@ Outputs: [[definition]]
 Get the [[Holochain address]]es of the definitions in a specific catalog.
 
 Inputs:
- - `catalog_type`: string, [[definition]]-type the catalog stores ("Game", "Component," etc.)
- - `catalog_name`: string, name of the catalog (base catalogs are "[catalog_type]-Catalog")
+ - `catalog_type`: string ([[definition]]-type the catalog stores--"Game", "Component," etc.)
+ - `catalog_name`: string (name of the catalog--base catalogs are "[catalog_type]-Catalog")
 
 Outputs: List of addresses
 
@@ -58,8 +58,8 @@ Outputs: List of [[definition]]s
 Get definitions from a specific catalog.
 
 Inputs:
- - `catalog_type`: string, [[definition]]-type the catalog stores ("Game", "Component," etc.)
- - `catalog_name`: string, name of the catalog (base catalogs are "[catalog_type]-Catalog")
+ - `catalog_type`: string ([[definition]]-type the catalog stores--"Game", "Component," etc.)
+ - `catalog_name`: string (name of the catalog--base catalogs are "[catalog_type]-Catalog")
 
 Outputs: List of [[definition]]s
 
@@ -81,6 +81,6 @@ Subscribe to the IPFS node and periodically share metadata to it.
 
 Inputs:
  - `node`: IPFS object
- - `TOPIC`: string, topic to share and retrieve IPFS data through
- - `typeArray`: array of strings, the metadata types to be shared and retrieved (definition types: "Format", "Game", etc.)
- - `shareFunction`: function to plug data into when retrieved (generally a `submitDefinition` function)
+ - `TOPIC`: string (topic to share and retrieve IPFS data through)
+ - `typeArray`: array of strings (the metadata types to be shared and retrieved--definition types: "Format", "Game", etc.)
+ - `shareFunction`: function (to plug data into when retrieved, generally a `submitDefinition` function)
