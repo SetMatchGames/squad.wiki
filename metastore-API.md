@@ -42,15 +42,15 @@ Outputs: [[definition]]
 Get the [[Holochain address]]es of the definitions in a specific catalog.
 
 Inputs:
- - `catalog_type`: string ([[definition]]-type the catalog stores--"Game", "Component," etc.)
- - `catalog_name`: string (name of the catalog--base catalogs are "[catalog_type]-Catalog")
+ - `catalog_type`: string ([[definition]]-type the catalog stores -- "Game", "Component," etc.)
+ - `catalog_name`: string (name of the catalog -- base catalogs are "[catalog_type]-Catalog")
 
 Outputs: List of addresses
 
 #### `getAllDefinitionsOfType(catalog_type)`
 Get all definitions of a certain type from the base catalog for that type.
 
-Inputs: `catalog_type` (string, [[definition]]-type the catalog stores--"Game", "Component," etc.)
+Inputs: `catalog_type` (string, [[definition]]-type the catalog stores -- "Game", "Component," etc.)
 
 Outputs: List of [[definition]]s
 
@@ -58,8 +58,8 @@ Outputs: List of [[definition]]s
 Get definitions from a specific catalog.
 
 Inputs:
- - `catalog_type`: string ([[definition]]-type the catalog stores--"Game", "Component," etc.)
- - `catalog_name`: string (name of the catalog--base catalogs are "[catalog_type]-Catalog")
+ - `catalog_type`: string ([[definition]]-type the catalog stores -- "Game", "Component," etc.)
+ - `catalog_name`: string (name of the catalog -- base catalogs are "[catalog_type]-Catalog")
 
 Outputs: List of [[definition]]s
 
@@ -82,5 +82,5 @@ Subscribe to the IPFS node and periodically share metadata to it.
 Inputs:
  - `node`: IPFS object
  - `TOPIC`: string (topic to share and retrieve IPFS data through)
- - `typeArray`: array of strings (the metadata types to be shared and retrieved--definition types: "Format", "Game", etc.)
+ - `typeArray`: array of strings (the metadata types to be shared and retrieved -- definition types: "Format", "Game", etc.)
  - `shareFunction`: function (to plug data into when retrieved, generally a `submitDefinition` function)
