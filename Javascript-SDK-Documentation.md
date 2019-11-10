@@ -24,7 +24,7 @@ Inputs:
 Register a new game runner (e.g. code that takes in game metadata and launches the game).
 
 Inputs:
- - `type_`: string (the name of the runner)
+ - `type_`: string (the game type it will run)
  - `runner`: function (the runner)
 
 ### `metastore`
