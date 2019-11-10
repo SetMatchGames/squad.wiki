@@ -9,7 +9,7 @@ The Squad SDK aims to enable game developers to build games incorporating commun
 
 (All of this functionality also applies to games themselves.)
 
-The SDK is also being using to build squad.games, a game store and launcher for games submitted in the squad ecosystem (games submitted to the metastore and curation market). 
+The SDK is also being used to build squad.games, a game store and launcher for games submitted in the squad ecosystem (games submitted to the metastore and curation market). 
 
 The SDK is currently implemented only in Javascript (as we are starting with web games), but we hope to implement it in many environments in the future.
 
