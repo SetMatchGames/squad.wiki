@@ -1,4 +1,4 @@
-version: ***Pre-alpha***
+Version: ***Pre-alpha***
 
 Squad's metastore package is a p2p storage system built using Holochain.
 
