@@ -24,14 +24,14 @@ metastore.on('open', () => {
 #### `createDefinition(definition)`
 Create a new `definition` metadata entry in the shared metastore.
 
-Inputs: `definition` ([[definition]])
+Inputs: [[definition]]
 
 Outputs: [[Holochain address]] (the address of the new definition in the metastore)
 
 #### `getDefinition(address)`
 Get a [[definition]] from the metastore using its [[Holochain address]].
 
-Inputs: `address` ([[Holochain address]])
+Inputs: [[Holochain address]]
 
 Outputs: [[definition]]
 
