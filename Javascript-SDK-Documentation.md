@@ -27,10 +27,10 @@ Inputs:
  - `type_`: string (the game type it will run)
  - `runner`: function (the runner)
 
-### `metastore`
+#### `metastore`
 The [[metastore API]]: used to store and pass around metadata for games and game elements in a p2p manner. Built on Holochain.
 
-### `curation`
+#### `curation`
 The [[curation API]]: used to create automated token markets for games and game elements (curved bonds), associated with metadata in the metastore. Also includes "curation market" features (discoverability powered by market activity). Built on Ethereum and requires a connection to [Web3](https://web3js.readthedocs.io/en/v1.2.0/index.html).
 
 #### `newDefinitionWithBond(definition, addressOfCurve, initialBuyUnits, opts)`
