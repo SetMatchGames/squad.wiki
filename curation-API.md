@@ -1,4 +1,4 @@
-version: ***Pre-alpha***
+Version: ***Pre-alpha***
 
 Squad's curation market package is an automated token market generator built on Ethereum.
 ## API
